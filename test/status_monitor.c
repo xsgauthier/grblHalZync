@@ -11,7 +11,7 @@
 #include <time.h>
 #include <unistd.h>
 
-#define DEV_UIO1_STATUS        "/dev/uio0"
+#define DEV_UIO1_STATUS        "/dev/uio1"
 
 /* /dev/uio1 (read-only status register) */
 #define UIO1_LIMIT_X_BIT       (1U << 0)
