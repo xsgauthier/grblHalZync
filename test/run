@@ -69,4 +69,4 @@ esac
 
 echo ">>> Running $out_bin"
 echo "----------------------------------------"
-exec "sudo ./$out_bin" "$@"
+sudo ./$out_bin $@
